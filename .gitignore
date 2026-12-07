@@ -1,0 +1,7 @@
+build/
+*.nro
+*.elf
+*.nacp
+*.nso
+*.map
+*.lst

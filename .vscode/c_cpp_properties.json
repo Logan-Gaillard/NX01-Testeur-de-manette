@@ -1,0 +1,20 @@
+{
+  "configurations": [
+    {
+      "name": "Switch",
+      "includePath": [
+        "${workspaceFolder}/source",
+        "${workspaceFolder}/include",
+        "/opt/devkitpro/libnx/include",
+        "/opt/devkitpro/portlibs/switch/include",
+        "/opt/devkitpro/portlibs/switch/include/SDL2"
+      ],
+      "defines": ["__SWITCH__", "__aarch64__"],
+      "compilerPath": "/opt/devkitpro/devkitA64/bin/aarch64-none-elf-g++",
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++20",
+      "intelliSenseMode": "linux-gcc-arm64"
+    }
+  ],
+  "version": 4
+}
